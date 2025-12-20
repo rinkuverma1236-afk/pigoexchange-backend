@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
-const kycController = require('../controllers/kycController');
-const { protect, authorize } = require('../middleware/auth');
+const kycController = require('./controllers/kycController');
+const { protect, authorize } = require('./middleware/auth');
 
 // User routes
 router.post('/submit', protect, kycController.submitKYC);
